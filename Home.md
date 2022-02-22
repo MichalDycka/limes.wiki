@@ -18,3 +18,7 @@ Michal Dyčka - data manager
 Václav Fröhlich - plugin developer
 
 Petr Vybral - plugin developer
+
+# Citation
+
+Dyčka, M. – Fröhlich, V. – Vybral, P. (year): Limes. Version (version) URL: https://github.com/WencelFrohlich/limes [last accessed: date]
