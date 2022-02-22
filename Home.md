@@ -9,6 +9,8 @@ Open access database of Roman military installations alongside the frontiers of 
 
 Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and open QGIS. After opening click on "Plugins" -> "Manage and installs Plugins" -> "Install from ZIP" -> select archive downloaded from [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and after click on "Install Plugin".
 
+**Plugin is supported only for QGIS version 3.22 and newest.**
+
 At now you can open plugin from plugin list.
 
 # Credits
