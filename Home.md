@@ -1,5 +1,5 @@
 # Limes 
-This QGIS plugin is for filtering and downloading ancient Rome military sites.
+This QGIS plugin is for filtering and downloading ancient Rome military sites
 Sites is aviable via GeoJSON viewer [link](https://github.com/WencelFrohlich/limes/blob/main/archeological_sites.geojson).
 
 # Description
