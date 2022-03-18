@@ -19,13 +19,24 @@ At now you can open plugin from plugin list.
 
 Here will be GIF images 
 
+For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site.
+This tool works with attributes:
+* Ort
+* Antiker Name
+* Klassifikation
+* Besatzung_Einheit
+
 ## Filteing by coordinates
 
 Here will be GIF images 
 
+The plugin is able to filter individual sites using the summaries and buffer sizes in kilometers. To get the correct result, you need to specify the coordinates in WGS84. The coordinates can be easily obtained by right-clicking on the map in QGIS.
+
 ## Another search examples
 
 Here will be GIF images 
+
+Other inputs are comboxes with multiple selections, text and numeric inputs. For each of the inputs there is a tooltip to explain the purpose.
 
 # Credits
 
