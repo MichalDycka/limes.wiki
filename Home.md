@@ -13,6 +13,20 @@ Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/ma
 
 At now you can open plugin from plugin list.
 
+# Tutorials and typical examples of use
+
+## Filteing by "Allgemeine Suche" (General Search)
+
+Here will be GIF images 
+
+## Filteing by coordinates
+
+Here will be GIF images 
+
+## Another search examples
+
+Here will be GIF images 
+
 # Credits
 
 Michal Dyčka - data manager
