@@ -19,7 +19,7 @@ At now you can open plugin from plugin list.
 
 ## Filteing by "Allgemeine Suche" (General Search)
 
-Here will be GIF images 
+![general_search](https://user-images.githubusercontent.com/99670585/160611508-0f03a8d0-80ee-400b-a95e-7637fdd9212e.gif)
 
 For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site.
 This tool works with attributes:
