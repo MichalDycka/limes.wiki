@@ -13,11 +13,7 @@ Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/ma
 
 At now you can open plugin from plugin list.
 
-
-https://user-images.githubusercontent.com/99670585/160607473-a20a8979-c704-4f95-8864-d11795b53e06.mp4
-
-
-
+![install_plugin](https://user-images.githubusercontent.com/99670585/160607577-d7ba97c4-1d9d-4cce-8d6c-45ab9f32c6dc.gif)
 
 # Tutorials and typical examples of use
 
