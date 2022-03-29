@@ -33,9 +33,9 @@ This tool works with attributes:
 
 The plugin is able to filter individual sites using the summaries and buffer sizes in kilometers. To get the correct result, you need to specify the coordinates in WGS84. The coordinates can be easily obtained by right-clicking on the map in QGIS.
 
-## Another search examples
-
 ![buffer_search_cropped](https://user-images.githubusercontent.com/99670585/160616965-1e5bd9f0-979b-45de-b8cc-3cbdb230be8b.gif)
+
+## Another search examples
 
 Other inputs are comboxes with multiple selections, text and numeric inputs. For each of the inputs there is a tooltip to explain the purpose.
 
