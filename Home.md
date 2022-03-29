@@ -30,7 +30,7 @@ This tool works with attributes:
 
 ## Filteing by coordinates
 
-Here will be GIF images 
+![general_search_cropped](https://user-images.githubusercontent.com/99670585/160615205-043263f1-bb50-4620-a9ba-3c8ba6581fba.gif)
 
 The plugin is able to filter individual sites using the summaries and buffer sizes in kilometers. To get the correct result, you need to specify the coordinates in WGS84. The coordinates can be easily obtained by right-clicking on the map in QGIS.
 
