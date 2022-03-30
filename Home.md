@@ -20,6 +20,7 @@ And now you can open plugin from plugin list.
 Attributes are sorted in three tabs: **Grundsuche** (General search), **Erweiterte** (advanced search) and **Datierung** (dating)  
 
 **Grundsuche** (General search)
+
 **Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit
 **Ort** : place, placename (usually in local language)
 **Provinz** : Province of the Roman Empire. In version 1.0 the list is up to 117 AD (link) https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg
