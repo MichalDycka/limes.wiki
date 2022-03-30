@@ -22,8 +22,11 @@ Attributes are sorted in three tabs: **Grundsuche** (General search), **Erweiter
 **Grundsuche** (General search)
 
 **Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit
+
 **Ort** : place, placename (usually in local language)
+
 **Provinz** : Province of the Roman Empire. In version 1.0 the list is up to 117 AD (link) https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg
+
 **Objekt** : type of installation. In version 1.0 the list contains Kleinkastell (fortlet), Temporares Lager (temporary camp), Kastell (auxiliary fort), Vexillationskastell (vexillation fort – basically between the size of an auxiliary fort and legionary fortress) and Legionslager (legionary fortress)
 **Pufferzonensuche** : buffer search - see below 
 ![buffer_search_cropped](https://user-images.githubusercontent.com/99670585/160616965-1e5bd9f0-979b-45de-b8cc-3cbdb230be8b.gif)
