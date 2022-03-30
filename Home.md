@@ -54,7 +54,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 **Datierung**
 Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit) - +/- 5 – 10 Jahren (+/- 5 – 10 years), +/- 1 Jahr (+/- 1 year) and nicht sicher (uncertain)
 
-As an alternative to the box search is also present the **Expression Input** . This tool is entirely optional and recommended only for experienced QGIS users. User can build his own search expression or edit the one constructed via filling the boxes
+As an alternative to the box search is also present the **Expression Input** (see GIF under Allgemeine Suche). This tool is entirely optional and recommended only for experienced QGIS users. User can build his own search expression or edit the one constructed via filling the boxes
 
 # Credits
 
