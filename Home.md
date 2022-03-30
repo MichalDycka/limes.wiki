@@ -22,13 +22,14 @@ Attributes are sorted in three tabs: **Grundsuche** (General search), **Erweiter
 **Grundsuche** (General search)
 
 **Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit
+![general_search_cropped](https://user-images.githubusercontent.com/99670585/160611952-0e5f08bc-1af0-4a6d-b9b4-376b820cae9d.gif)
 
 **Ort** : place, placename (usually in local language)
 
 **Provinz** : Province of the Roman Empire. In version 1.0 the list is up to 117 AD https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg
 
 **Objekt** : type of installation. In version 1.0 the list contains Kleinkastell (fortlet), Temporares Lager (temporary camp), Kastell (auxiliary fort), Vexillationskastell (vexillation fort – basically between the size of an auxiliary fort and legionary fortress) and Legionslager (legionary fortress)
-**Pufferzonensuche** : buffer search - see below 
+**Pufferzonensuche** : buffer search - The plugin is able to filter individual sites using the summaries and buffer sizes in kilometers. To get the correct result, you need to specify the coordinates in WGS84. The coordinates can be easily obtained by right-clicking on the map in QGIS. See below 
 ![buffer_search_cropped](https://user-images.githubusercontent.com/99670585/160616965-1e5bd9f0-979b-45de-b8cc-3cbdb230be8b.gif)
 
 **Erweiterte** (advanced search)
@@ -54,31 +55,7 @@ Attributes are sorted in three tabs: **Grundsuche** (General search), **Erweiter
 **Datierung**
 Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit) - +/- 5 – 10 Jahren (+/- 5 – 10 years), +/- 1 Jahr (+/- 1 year) and nicht sicher (uncertain)
 
-As an alternative to the box search is also present the Expression Input. This tool is entirely optional and recommended only for experienced QGIS users. User can build his own search expression or edit the one constructed via filling the boxes
-
-
-# Tutorials and typical examples of use
-
-## Filteing by "Allgemeine Suche" (General Search)
-
-![general_search_cropped](https://user-images.githubusercontent.com/99670585/160611952-0e5f08bc-1af0-4a6d-b9b4-376b820cae9d.gif)
-
-For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site.
-This tool works with attributes:
-* Ort
-* Antiker Name
-* Klassifikation
-* Besatzung_Einheit
-
-## Filteing by coordinates
-
-
-The plugin is able to filter individual sites using the summaries and buffer sizes in kilometers. To get the correct result, you need to specify the coordinates in WGS84. The coordinates can be easily obtained by right-clicking on the map in QGIS.
-
-
-## Another search examples
-
-Other inputs are comboxes with multiple selections, text and numeric inputs. For each of the inputs there is a tooltip to explain the purpose.
+As an alternative to the box search is also present the **Expression Input** . This tool is entirely optional and recommended only for experienced QGIS users. User can build his own search expression or edit the one constructed via filling the boxes
 
 # Credits
 
