@@ -17,26 +17,26 @@ And now you can open plugin from plugin list.
 
 # Description of attributes
 
-Attributes are sorted in three tabs: **Grundsuche **(General search), **Erweiterte **(advanced search) and **Datierung **(dating)  
+Attributes are sorted in three tabs: **Grundsuche** (General search), **Erweiterte** (advanced search) and **Datierung** (dating)  
 
 **Grundsuche** (General search)
-**Allgemeine Suche**: For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort,    Antiker Name, Klassifikation, Besatzung Einheit
-**Ort**: place, placename (usually in local language)
-**Provinz**: Province of the Roman Empire. In version 1.0 the list is up to 117 AD (link) https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg
-**Objekt**: type of installation. In version 1.0 the list contains Kleinkastell (fortlet), Temporares Lager (temporary camp), Kastell (auxiliary fort), Vexillationskastell (vexillation fort – basically between the size of an auxiliary fort and legionary fortress) and Legionslager (legionary fortress)
-**Pufferzonensuche**:
+**Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit
+**Ort** : place, placename (usually in local language)
+**Provinz** : Province of the Roman Empire. In version 1.0 the list is up to 117 AD (link) https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg
+**Objekt** : type of installation. In version 1.0 the list contains Kleinkastell (fortlet), Temporares Lager (temporary camp), Kastell (auxiliary fort), Vexillationskastell (vexillation fort – basically between the size of an auxiliary fort and legionary fortress) and Legionslager (legionary fortress)
+**Pufferzonensuche** : buffer search - see below 
 ![buffer_search_cropped](https://user-images.githubusercontent.com/99670585/160616965-1e5bd9f0-979b-45de-b8cc-3cbdb230be8b.gif)
 
-**Erweiterte **(advanced search)
-**Antiker Name**: Ancient name. Transcription may vary, there can be duplicates and for majority of sites it is unknown
-**Grosse**: size of the installation in hectares. Values can be entered in two decimals.
-**Annex**: size of the annex if present. Values can be entered in two decimals.
-**Umwehrung**: defences. In version 1.0 the list contains Holz-Erde+Stein (timber-earthen construction followed by reconstruction in stone), Unbekannt (unknown), Stein (stone construction) and Holz-Erde (timber-earthen construction)
-**Annex**: fortified extension of the Roman fort or camp. Binary expression (Ja-yes/Nein-no) + uncertainty (Nein/Unbekannt)
-**Limes**: group of sites forming a frontier. In general, this is a modern concept (Obergermanisch-Raetischer Limes, Antonine Wall etc.)
-**Klassifikation**: sites grouped together with different logic than used in case of Limes attribute. E.g. Auxiliary forts alongside the Roman road are considered as related to it (Iter __ according the Antonine Itinerary (link) https://la.wikisource.org/wiki/Itinerarium_Antonini_Augusti) 
-**Besatzung**: garrison. In version 1.0 the list contains Cohors Peditata (auxiliary infantry), Ala (auxiliary cavalry), Legio (legion), Flotte (fleet), Cohors Equitata (mixed auxiliary unit) and Numerus (Numeri, another type of auxiliary unit)
-**Besatzung Einheit**: unit. Cohors Peditata – Cohors “latin number” “epitome”, Legio – Legio “latin number” “epitome”, Ala “latin number” “epitome”, Flotte – Classis “name of a province”, Cohors Equitata – Cohors “latin number” “epitome” “Equitata”, Numerus – Numerus “epitome”
+**Erweiterte** (advanced search)
+**Antiker Name** : Ancient name. Transcription may vary, there can be duplicates and for majority of sites it is unknown
+**Grosse** : size of the installation in hectares. Values can be entered in two decimals.
+**Annex** : size of the annex if present. Values can be entered in two decimals.
+**Umwehrung** : defences. In version 1.0 the list contains Holz-Erde+Stein (timber-earthen construction followed by reconstruction in stone), Unbekannt (unknown), Stein (stone construction) and Holz-Erde (timber-earthen construction)
+**Annex** : fortified extension of the Roman fort or camp. Binary expression (Ja-yes/Nein-no) + uncertainty (Nein/Unbekannt)
+**Limes** : group of sites forming a frontier. In general, this is a modern concept (Obergermanisch-Raetischer Limes, Antonine Wall etc.)
+**Klassifikation** : sites grouped together with different logic than used in case of Limes attribute. E.g. Auxiliary forts alongside the Roman road are considered as related to it (Iter __ according the Antonine Itinerary (link) https://la.wikisource.org/wiki/Itinerarium_Antonini_Augusti) 
+**Besatzung** : garrison. In version 1.0 the list contains Cohors Peditata (auxiliary infantry), Ala (auxiliary cavalry), Legio (legion), Flotte (fleet), Cohors Equitata (mixed auxiliary unit) and Numerus (Numeri, another type of auxiliary unit)
+**Besatzung Einheit** : unit. Cohors Peditata – Cohors “latin number” “epitome”, Legio – Legio “latin number” “epitome”, Ala “latin number” “epitome”, Flotte – Classis “name of a province”, Cohors Equitata – Cohors “latin number” “epitome” “Equitata”, Numerus – Numerus “epitome”
 
 **Datierung**
 Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit) - +/- 5 – 10 Jahren (+/- 5 – 10 years), +/- 1 Jahr (+/- 1 year) and nicht sicher (uncertain)
