@@ -8,6 +8,7 @@ The interface language is currently German. Other language versions are being de
 # How to install QGIS Plugin
 
 **Plugin is supported only for QGIS version 3.22 and newer.**
+
 Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and open QGIS. After opening click on "Plugins" -> "Manage and installs Plugins" -> "Install from ZIP" -> select archive downloaded from [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and after click on "Install Plugin".
 
 And now you can open plugin from plugin list.
