@@ -7,9 +7,8 @@ The interface language is currently German. Other language versions are being de
 
 # How to install QGIS Plugin
 
-Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and open QGIS. After opening click on "Plugins" -> "Manage and installs Plugins" -> "Install from ZIP" -> select archive downloaded from [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and after click on "Install Plugin".
-
 **Plugin is supported only for QGIS version 3.22 and newer.**
+Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and open QGIS. After opening click on "Plugins" -> "Manage and installs Plugins" -> "Install from ZIP" -> select archive downloaded from [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and after click on "Install Plugin".
 
 And now you can open plugin from plugin list.
 
@@ -17,9 +16,9 @@ And now you can open plugin from plugin list.
 
 # Description of attributes
 
-Attributes are sorted in three tabs: **Grundsuche** (General search), **Erweiterte** (advanced search) and **Datierung** (dating)  
+Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte** (advanced search) and **Datierung** (dating)  
 
-**Grundsuche** (General search)
+**Grundsuche** (basic search)
 
 **Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit
 ![general_search_cropped](https://user-images.githubusercontent.com/99670585/160611952-0e5f08bc-1af0-4a6d-b9b4-376b820cae9d.gif)
