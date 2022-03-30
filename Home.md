@@ -18,7 +18,7 @@ And now you can open plugin from plugin list.
 
 # Description of attributes
 
-Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte** (advanced search) and **Datierung** (dating)  
+Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte** (advanced search) and **Datierung** (dating). Attributes can be combined within individual tabs and between them. For details see Expression Input 
 
 ## **Grundsuche** (basic search)
 
@@ -32,6 +32,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 **Provinz** : Province of the Roman Empire. In version 1.0 the list is up to 117 AD https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg
 
 **Objekt** : type of installation. In version 1.0 the list contains Kleinkastell (fortlet), Temporares Lager (temporary camp), Kastell (auxiliary fort), Vexillationskastell (vexillation fort – basically between the size of an auxiliary fort and legionary fortress) and Legionslager (legionary fortress)
+
 **Pufferzonensuche** : buffer search - The plugin is able to filter individual sites using the summaries and buffer sizes in kilometers. To get the correct result, you need to specify the coordinates in WGS84. The coordinates can be easily obtained by right-clicking on the map in QGIS. See below 
 
 
@@ -59,6 +60,8 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 ## **Datierung**
 Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit) - +/- 5 – 10 Jahren (+/- 5 – 10 years), +/- 1 Jahr (+/- 1 year) and nicht sicher (uncertain)
+
+## Expression Input
 
 As an alternative to the box search is also present the **Expression Input** (see GIF under Allgemeine Suche). This tool is entirely optional and recommended only for experienced QGIS users. User can build his own search expression or edit the one constructed via filling the boxes
 
