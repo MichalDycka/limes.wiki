@@ -11,7 +11,7 @@ Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/ma
 
 **Plugin is supported only for QGIS version 3.22 and newest.**
 
-At now you can open plugin from plugin list.
+And now you can open plugin from plugin list.
 
 ![install_plugin](https://user-images.githubusercontent.com/99670585/160607577-d7ba97c4-1d9d-4cce-8d6c-45ab9f32c6dc.gif)
 
