@@ -1,5 +1,5 @@
 # Limes 
-Limes plugin is a tool developed by German Archaeological Institute for spatial studying of the Roman frontiers. Entries are available via GeoJSON viewer [link](https://github.com/WencelFrohlich/limes/blob/main/archeological_sites.geojson).
+Limes plugin is a tool developed by German Archaeological Institute for spatial studies of the Roman frontiers. Entries are available via GeoJSON viewer under this [link](https://github.com/WencelFrohlich/limes/blob/main/archeological_sites.geojson).
 
 # Description
 Open access database of Roman military installations alongside the frontiers of the Roman Empire (Limes). Included are forts and camps as well as smaller installations like watchtowers and fortlets. Where possible, dating and spatial reference are included together with basic classification and information about garrison.
