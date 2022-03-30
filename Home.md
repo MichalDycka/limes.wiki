@@ -25,7 +25,7 @@ Attributes are sorted in three tabs: **Grundsuche** (General search), **Erweiter
 
 **Ort** : place, placename (usually in local language)
 
-**Provinz** : Province of the Roman Empire. In version 1.0 the list is up to 117 AD (link) https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg
+**Provinz** : Province of the Roman Empire. In version 1.0 the list is up to 117 AD [link]https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg.
 
 **Objekt** : type of installation. In version 1.0 the list contains Kleinkastell (fortlet), Temporares Lager (temporary camp), Kastell (auxiliary fort), Vexillationskastell (vexillation fort – basically between the size of an auxiliary fort and legionary fortress) and Legionslager (legionary fortress)
 **Pufferzonensuche** : buffer search - see below 
