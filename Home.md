@@ -19,7 +19,7 @@ And now you can open plugin from plugin list.
 
 Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte** (advanced search) and **Datierung** (dating)  
 
-**Grundsuche** (basic search)
+## **Grundsuche** (basic search)
 
 **Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit.
 
@@ -36,7 +36,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 ![buffer_search_cropped](https://user-images.githubusercontent.com/99670585/160616965-1e5bd9f0-979b-45de-b8cc-3cbdb230be8b.gif)
 
-**Erweiterte** (advanced search)
+## **Erweiterte** (advanced search)
 
 **Antiker Name** : Ancient name. Transcription may vary, there can be duplicates and for majority of sites it is unknown
 
@@ -56,7 +56,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Besatzung Einheit** : unit. Cohors Peditata – Cohors “latin number” “epitome”, Legio – Legio “latin number” “epitome”, Ala “latin number” “epitome”, Flotte – Classis “name of a province”, Cohors Equitata – Cohors “latin number” “epitome” “Equitata”, Numerus – Numerus “epitome”
 
-**Datierung**
+## **Datierung**
 Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit) - +/- 5 – 10 Jahren (+/- 5 – 10 years), +/- 1 Jahr (+/- 1 year) and nicht sicher (uncertain)
 
 As an alternative to the box search is also present the **Expression Input** (see GIF under Allgemeine Suche). This tool is entirely optional and recommended only for experienced QGIS users. User can build his own search expression or edit the one constructed via filling the boxes
