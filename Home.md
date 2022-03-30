@@ -12,6 +12,7 @@ Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/ma
 
 And now you can open plugin from plugin list.
 
+
 ![install_plugin](https://user-images.githubusercontent.com/99670585/160607577-d7ba97c4-1d9d-4cce-8d6c-45ab9f32c6dc.gif)
 
 # Description of attributes
@@ -20,7 +21,9 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Grundsuche** (basic search)
 
-**Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit
+**Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit.
+
+
 ![general_search_cropped](https://user-images.githubusercontent.com/99670585/160611952-0e5f08bc-1af0-4a6d-b9b4-376b820cae9d.gif)
 
 **Ort** : place, placename (usually in local language)
@@ -29,6 +32,8 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Objekt** : type of installation. In version 1.0 the list contains Kleinkastell (fortlet), Temporares Lager (temporary camp), Kastell (auxiliary fort), Vexillationskastell (vexillation fort – basically between the size of an auxiliary fort and legionary fortress) and Legionslager (legionary fortress)
 **Pufferzonensuche** : buffer search - The plugin is able to filter individual sites using the summaries and buffer sizes in kilometers. To get the correct result, you need to specify the coordinates in WGS84. The coordinates can be easily obtained by right-clicking on the map in QGIS. See below 
+
+
 ![buffer_search_cropped](https://user-images.githubusercontent.com/99670585/160616965-1e5bd9f0-979b-45de-b8cc-3cbdb230be8b.gif)
 
 **Erweiterte** (advanced search)
