@@ -9,7 +9,7 @@ The interface language is currently German. Other language versions are being de
 
 Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and open QGIS. After opening click on "Plugins" -> "Manage and installs Plugins" -> "Install from ZIP" -> select archive downloaded from [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and after click on "Install Plugin".
 
-**Plugin is supported only for QGIS version 3.22 and newest.**
+**Plugin is supported only for QGIS version 3.22 and newer.**
 
 And now you can open plugin from plugin list.
 
