@@ -58,7 +58,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Besatzung Einheit** : unit. Cohors Peditata – Cohors “latin number” “epitome”, Legio – Legio “latin number” “epitome”, Ala “latin number” “epitome”, Flotte – Classis “name of a province”, Cohors Equitata – Cohors “latin number” “epitome” “Equitata”, Numerus – Numerus “epitome”
 
-## **Datierung**
+## **Datierung** (dating)
 Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit) - +/- 5 – 10 Jahren (+/- 5 – 10 years), +/- 1 Jahr (+/- 1 year) and nicht sicher (uncertain)
 
 ## Expression Input
