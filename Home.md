@@ -13,10 +13,7 @@ Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/ma
 
 And now you can open plugin from plugin list.
 
-https://user-images.githubusercontent.com/99670585/161031377-31100461-546f-4b59-a292-97c64c85423e.mp4
-
-
-![install_plugin](https://user-images.githubusercontent.com/99670585/160607577-d7ba97c4-1d9d-4cce-8d6c-45ab9f32c6dc.gif)
+![install_plugin](https://user-images.githubusercontent.com/99670585/161032088-72ad37ef-90fc-46ad-bfea-ea6a2aa758d5.gif)
 
 # Description of attributes
 
@@ -26,8 +23,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit.
 
-
-![general_search_cropped](https://user-images.githubusercontent.com/99670585/160611952-0e5f08bc-1af0-4a6d-b9b4-376b820cae9d.gif)
+![general_search](https://user-images.githubusercontent.com/99670585/161032200-ea3c1db9-37c9-421a-bc65-5044072548a1.gif)
 
 **Ort** : place, placename (usually in local language)
 
@@ -37,8 +33,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Pufferzonensuche** : buffer search - The plugin is able to filter individual sites using the summaries and buffer sizes in kilometers. To get the correct result, you need to specify the coordinates in WGS84. The coordinates can be easily obtained by right-clicking on the map in QGIS. See below 
 
-
-![buffer_search_cropped](https://user-images.githubusercontent.com/99670585/160616965-1e5bd9f0-979b-45de-b8cc-3cbdb230be8b.gif)
+![buffer_search](https://user-images.githubusercontent.com/99670585/161033585-82090fd2-30ff-4fca-b373-707e4f8a2e26.gif)
 
 ## **Erweiterte** (advanced search)
 
