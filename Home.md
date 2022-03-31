@@ -13,6 +13,8 @@ Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/ma
 
 And now you can open plugin from plugin list.
 
+https://user-images.githubusercontent.com/99670585/161031377-31100461-546f-4b59-a292-97c64c85423e.mp4
+
 
 ![install_plugin](https://user-images.githubusercontent.com/99670585/160607577-d7ba97c4-1d9d-4cce-8d6c-45ab9f32c6dc.gif)
 
