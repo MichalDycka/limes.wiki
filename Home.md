@@ -52,10 +52,19 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Besatzung** : garrison. In version 1.0 the list contains [Cohors Peditata](https://de.wikipedia.org/wiki/Kohorte#R%C3%B6mische_Kaiserzeit) (auxiliary infantry), [Ala](https://de.wikipedia.org/wiki/Ala_(Milit%C3%A4r)#Kaiserzeit) (auxiliary cavalry), [Legio ](https://de.wikipedia.org/wiki/R%C3%B6mische_Legion#Die_Legion_der_fr%C3%BChen_und_hohen_Kaiserzeit_(27_v._Chr._bis_284_n._Chr.))(legion), [Flotte ](https://de.wikipedia.org/wiki/R%C3%B6mische_Marine#Die_Flottillen)(fleet), [Cohors Equitata ](https://de.wikipedia.org/wiki/Kohorte#Römische_Kaiserzeit)(mixed auxiliary unit) and [Numerus ](https://de.wikipedia.org/wiki/Numerus_(Hilfstruppe))(Numeri, another type of auxiliary unit)
 
-**Besatzung Einheit** : unit. Cohors Peditata – Cohors “latin number” “epitome”, Legio – Legio “latin number” “epitome”, Ala “latin number” “epitome”, Flotte – Classis “name of a province”, Cohors Equitata – Cohors “latin number” “epitome” “Equitata”, Numerus – Numerus “epitome”
+**Besatzung Einheit** : unit. 
+Cohors Peditata – Cohors “latin number” “epitome” e.g. Cohors II Lingonum
+Legio – Legio “latin number” “epitome” e.g. Legio II Augusta
+Ala “latin number” “epitome” e.g. Ala I Pannoniorum Sabiniana
+Flotte – Classis “name of a province” e.g. Classis Britannica
+Cohors Equitata – Cohors “latin number” “epitome” “Equitata” e.g. Cohors II Delmatarum Equitata
+Numerus – Numerus “epitome” e.g. Numerus Brittonum Elantiensium
 
 ## **Datierung** (dating)
-Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit) - +/- 5 – 10 Jahren (+/- 5 – 10 years), +/- 1 Jahr (+/- 1 year) and nicht sicher (uncertain)
+Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit):
++/- 5 – 10 Jahren (+/- 5 – 10 years)
++/- 1 Jahr (+/- 1 year) 
+nicht sicher (uncertain)
 
 ## Expression Input
 
