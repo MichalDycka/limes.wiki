@@ -10,7 +10,7 @@ Limes plugin is meant to allow an easy search of Roman military sites across the
 
 Download plugin from this [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and open QGIS. After opening click on "Plugins" -> "Manage and installs Plugins" -> "Install from ZIP" -> select archive downloaded from [link](https://github.com/WencelFrohlich/limes/blob/main/limes.zip) and after click on "Install Plugin".
 
-And now you can open plugin from plugin list.
+And now you can open plugin from plugin list. For easy installation just follow the GIF below!
 
 ![install_plugin](https://user-images.githubusercontent.com/99670585/161032088-72ad37ef-90fc-46ad-bfea-ea6a2aa758d5.gif)
 
