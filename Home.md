@@ -20,7 +20,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 ## **Grundsuche** (basic search)
 
-**Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding site. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit.
+**Allgemeine Suche** : For simplified filtering of archaeological sites, it is possible to enter a text expression that can be used to retrieve the corresponding sites. This tool works with attributes: Ort, Antiker Name, Klassifikation, Besatzung Einheit.
 
 ![general_search](https://user-images.githubusercontent.com/99670585/161032200-ea3c1db9-37c9-421a-bc65-5044072548a1.gif)
 
