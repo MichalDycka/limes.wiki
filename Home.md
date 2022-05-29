@@ -26,7 +26,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Ort** : place, placename (usually in local language)
 
-**Provinz** : Province of the Roman Empire. In version 1.0 the list is up to 117 AD https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg
+**Provinz** : Province of the Roman Empire. In version 1.0 the list is up to [117 AD](https://en.wikipedia.org/wiki/Roman_province#/media/File:RomanEmpire_117.svg)
 
 **Objekt** : type of installation. In version 1.0 the list contains Kleinkastell (fortlet), Temporares Lager (temporary camp), Kastell (auxiliary fort), Vexillationskastell (vexillation fort – basically between the size of an auxiliary fort and legionary fortress) and Legionslager (legionary fortress)
 
@@ -46,7 +46,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Annex** : fortified extension of the Roman fort or camp. Binary expression (Ja-yes/Nein-no) + uncertainty (Nein/Unbekannt)
 
-**Limes** : group of sites forming a frontier. In general, this is a modern [concept](https://en.wikipedia.org/wiki/Roman_military_frontiers_and_fortifications)(Obergermanisch-Raetischer Limes, Antonine Wall etc.)
+**Limes** : group of sites forming a frontier. In general, this is a modern [concept](https://en.wikipedia.org/wiki/Roman_military_frontiers_and_fortifications) (Obergermanisch-Raetischer Limes, Antonine Wall etc.)
 
 **Klassifikation** : sites grouped together with different logic than used in case of Limes attribute. E.g. Auxiliary forts alongside the Roman road are considered as related to it (Iter __ according the Antonine Itinerary (link) https://la.wikisource.org/wiki/Itinerarium_Antonini_Augusti)
 
