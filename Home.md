@@ -46,7 +46,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Annex** : fortified extension of the Roman fort or camp. Binary expression (Ja-yes/Nein-no) + uncertainty (Nein/Unbekannt)
 
-**Limes** : group of sites forming a frontier. In general, this is a modern concept (Obergermanisch-Raetischer Limes, Antonine Wall etc.)
+**Limes** : group of sites forming a frontier. In general, this is a modern [concept](https://en.wikipedia.org/wiki/Roman_military_frontiers_and_fortifications)(Obergermanisch-Raetischer Limes, Antonine Wall etc.)
 
 **Klassifikation** : sites grouped together with different logic than used in case of Limes attribute. E.g. Auxiliary forts alongside the Roman road are considered as related to it (Iter __ according the Antonine Itinerary (link) https://la.wikisource.org/wiki/Itinerarium_Antonini_Augusti)
 
