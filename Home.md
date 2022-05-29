@@ -2,8 +2,7 @@
 Limes plugin is a tool developed by German Archaeological Institute (DAI) for spatial studies of the Roman frontiers. Entries are available via GeoJSON viewer under this [link](https://github.com/WencelFrohlich/limes/blob/main/archeological_sites.geojson).
 
 # Description
-Limes plugin is meant to allow an easy search of Roman military sites across the former Roman empire. It is a SpatialLITE database for which the plugin serves as an interface. The data contained in this database are compilation of Dr. Gabriele Rasbach database and various other sources (all quoted under attribute Literatur/Quellen). 
-The interface language is currently German. Other language versions are being developed. The database at hand is currently version 1.0, which means that it contains data mostly from western Roman provinces (almost exclusively Britain now), but the aim is to list all known Roman military sites including auxiliary and legionary forts, naval bases, various types of fortlets, watchtowers, temporary camps and more. 
+Limes plugin is meant to allow an easy search of Roman military sites across the former Roman Empire. It is a SpatialLITE database for which the plugin serves as an interface. The data contained in this database are compilation of Dr. Gabriele Rasbach database and various other sources (all quoted under attribute Literatur/Quellen). The interface language is currently German. Other language versions are being developed. The database at hand is currently version 1.0, which means that it contains data mostly from western Roman provinces (almost exclusively current United Kingdom and Germany), but the aim is to list all known Roman military sites including auxiliary and legionary forts, naval bases, various types of fortlets, watchtowers, temporary camps and more across the former Roman Empire. 
 
 # How to install QGIS Plugin
 
