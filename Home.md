@@ -16,7 +16,7 @@ And now you can open plugin from plugin list. For easy installation just follow 
 
 # Description of attributes
 
-Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte** (advanced search) and **Datierung** (dating). Attributes can be combined within individual tabs and between them. For details see Expression Input 
+Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte** (advanced search) and **Datierung** (dating). Attributes can be combined within individual tabs and between them. For details see Expression Input and GIF below!
 
 ## **Grundsuche** (basic search)
 
