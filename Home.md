@@ -48,7 +48,7 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Limes** : group of sites forming a frontier. In general, this is a modern [concept](https://en.wikipedia.org/wiki/Roman_military_frontiers_and_fortifications) (Obergermanisch-Raetischer Limes, Antonine Wall etc.)
 
-**Klassifikation** : sites grouped together with different logic than used in case of Limes attribute. E.g. Auxiliary forts alongside the Roman road are considered as related to it (Iter __ according the Antonine Itinerary (link) https://la.wikisource.org/wiki/Itinerarium_Antonini_Augusti)
+**Klassifikation** : sites grouped together with different logic than used in case of Limes attribute. E.g. Auxiliary forts alongside the Roman road are considered as related to it (Iter __ according the [Antonine Itinerary](https://la.wikisource.org/wiki/Itinerarium_Antonini_Augusti) or watchtowers alongside the continental limes can be related to its relevant [section ](https://de.wikipedia.org/wiki/Kastell_Seckmauern#Limesverlauf_zwischen_den_Kastellen_Seckmauern_und_L%C3%BCtzelbach) or milecastles are numbered according to their positions on [Hadrian’s Wall](https://de.wikipedia.org/wiki/Meilenkastelle_und_Wachtürme_am_Hadrianswall#Meilenkastelle). 
 
 **Besatzung** : garrison. In version 1.0 the list contains Cohors Peditata (auxiliary infantry), Ala (auxiliary cavalry), Legio (legion), Flotte (fleet), Cohors Equitata (mixed auxiliary unit) and Numerus (Numeri, another type of auxiliary unit)
 
