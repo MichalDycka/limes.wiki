@@ -54,17 +54,17 @@ Attributes are sorted in three tabs: **Grundsuche** (basic search), **Erweiterte
 
 **Besatzung Einheit** : unit.
 
-Cohors Peditata – Cohors “latin number” “epitome” e.g. Cohors II Lingonum
+Cohors Peditata – _Cohors_ “latin number” “epitome” e.g. _Cohors II Lingonum_
 
-Legio – Legio “latin number” “epitome” e.g. Legio II Augusta
+Legio – _Legio_ “latin number” “epitome” e.g. _Legio II Augusta_
 
-Ala “latin number” “epitome” e.g. Ala I Pannoniorum Sabiniana
+Ala – _Ala_ “latin number” “epitome” e.g. _Ala I Pannoniorum Sabiniana_
 
-Flotte – Classis “name of a province” e.g. Classis Britannica
+Flotte – _Classis_ “name of a province” e.g. _Classis Britannica_
 
-Cohors Equitata – Cohors “latin number” “epitome” “Equitata” e.g. Cohors II Delmatarum Equitata
+Cohors Equitata – _Cohors_ “latin number” “epitome” “Equitata” e.g. _Cohors II Delmatarum Equitata_
 
-Numerus – Numerus “epitome” e.g. Numerus Brittonum Elantiensium
+Numerus – _Numerus_ “epitome” e.g. _Numerus Brittonum Elantiensium_
 
 ## **Datierung** (dating)
 Separate entries for construction (Anfnang) and abandonment (Ende) of the installations. For each of them can be used a time span limited between – 500 and 1000. Optionally can be also filled the estimated precision of dating (Ganauigkeit):
